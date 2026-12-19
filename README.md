@@ -127,44 +127,20 @@
   </tr>
 </table>
 
-<!-- Project 2: Auto Spa -->
-<table width="90%" style="border-collapse: collapse; background: rgba(87, 149, 204, 0.05); backdrop-filter: blur(10px); border: 1px solid #5795CC; border-radius: 10px; margin-bottom: 20px;" align="center">
-  <tr>
-    <td width="30%" align="center" style="padding: 20px;">
-      <img src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3eWduaGUxOHU2MWdycTBtMmJpMGg0czd0aGZicnIzbm9lOW5vZWo4aCZlcD12MV9naWZzX3JlbGF0ZWQmY3Q9Zw/l0Ex8FTMTisTINHNu/giphy.gif" width="220" alt="Auto Spa">
-    </td>
-    <td width="70%" style="padding: 20px;">
-      <h3 style="color:#5795CC; margin-top: 0;">✨ 2. Auto Spa — Interactive Motion Brand Experience</h3>
-      <p style="line-height: 1.6;">
-        A modern web experience powered by GSAP ScrollTrigger and interactive video scrubbing. The interface connects video playback directly to the user scroll position to deliver frame-accurate product walkthroughs.
-      </p>
-      <ul>
-        <li><b>Scrubbing Controls:</b> Smooth video playback synchronized with scroll distance.</li>
-        <li><b>High-Craft Polish:</b> Responsive typography, cinematic section pinning, and fluid element reveals.</li>
-        <li><b>Stack:</b> React, Next.js, TypeScript, Tailwind CSS, GSAP (ScrollTrigger).</li>
-      </ul>
-      <a href="#"><img src="https://img.shields.io/badge/Live_Demo-%E2%9C%A8-5795CC?style=for-the-badge" alt="Live Demo"/></a>
-    </td>
-  </tr>
-</table>
-
-<!-- Project 3: Concord -->
+<!-- Project 2: Salt & Ember -->
 <table width="90%" style="border-collapse: collapse; background: rgba(249, 121, 77, 0.05); backdrop-filter: blur(10px); border: 1px solid #5795CC; border-radius: 10px; margin-bottom: 20px;" align="center">
   <tr>
-    <td width="70%" style="padding: 20px;">
-      <h3 style="color:#5795CC; margin-top: 0;">💍 3. Concord — Matrimony Platform (MERN Stack)</h3>
+    <td style="padding: 20px;">
+      <h3 style="color:#5795CC; margin-top: 0;">🍽️ 2. Salt &amp; Ember</h3>
       <p style="line-height: 1.6;">
-        A responsive full-stack matrimony application featuring role-based access control (RBAC), premium member features, and secure authentication.
+        I built an online ordering site for a restaurant in Sylhet, Bangladesh.
       </p>
       <ul>
-        <li><b>Frontend:</b> Ant Design, React.js, TanStack Query, Recharts.</li>
-        <li><b>Backend, DB, Auth:</b> Node.js, Express.js, MongoDB, Firebase, and JWT.</li>
+        <li>Customers can browse the menu, place an order, and track its status. They pay cash on delivery.</li>
+        <li>Staff can manage orders, update the menu, and set store hours from a dashboard.</li>
+        <li><b>Built with:</b> Next.js, TypeScript, Express, and PostgreSQL.</li>
       </ul>
-      <a href="https://assignment-12-847d7.web.app"><img src="https://img.shields.io/badge/Live_Demo-%E2%9C%A8-5795CC?style=for-the-badge" alt="Live Demo"/></a>
-      <a href="https://github.com/IshakQuresheeAkib/concord"><img src="https://img.shields.io/badge/Client_Repo-Code-5795CC?style=for-the-badge" alt="Client Repo"/></a>
-    </td>
-    <td width="30%" align="center" style="padding: 20px;">
-      <img src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif" width="200" alt="Concord Platform">
+      <a href="https://salt-ember.vercel.app/"><img src="https://img.shields.io/badge/Live_Storefront-%E2%9C%A8-5795CC?style=for-the-badge" alt="Live Storefront"/></a>
     </td>
   </tr>
 </table>

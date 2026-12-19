@@ -131,14 +131,16 @@
 <table width="90%" style="border-collapse: collapse; background: rgba(249, 121, 77, 0.05); backdrop-filter: blur(10px); border: 1px solid #5795CC; border-radius: 10px; margin-bottom: 20px;" align="center">
   <tr>
     <td style="padding: 20px;">
-      <h3 style="color:#5795CC; margin-top: 0;">🍽️ 2. Salt &amp; Ember</h3>
+      <h3 style="color:#5795CC; margin-top: 0;">🍽️ 2. Salt &amp; Ember | Restaurant Ordering Platform</h3>
       <p style="line-height: 1.6;">
-        I built an online ordering site for a restaurant in Sylhet, Bangladesh.
+        I built a restaurant ordering platform for Salt &amp; Ember in Sylhet, Bangladesh. Customers can browse the menu, order for cash on delivery, and track their order. Staff use a separate dashboard to manage the menu and handle orders.
       </p>
       <ul>
-        <li>Customers can browse the menu, place an order, and track its status. They pay cash on delivery.</li>
-        <li>Staff can manage orders, update the menu, and set store hours from a dashboard.</li>
-        <li><b>Built with:</b> Next.js, TypeScript, Express, and PostgreSQL.</li>
+        <li><b>Storefront and API.</b> I built the storefront and staff dashboard with Next.js and TypeScript. An Express API uses Drizzle ORM to read and write menu, delivery, and order data in PostgreSQL.</li>
+        <li><b>Menu management.</b> Staff can change prices, sizes, and availability from the dashboard. Dish photos use signed Cloudinary uploads. Menu edits refresh the storefront cache so customers see the changes.</li>
+        <li><b>Checkout and delivery.</b> The server checks store hours and minimum order rules, then calculates prices and delivery fees from stored data. Cloudflare Turnstile helps block bots, and a unique request key prevents duplicate orders when checkout is retried. Staff confirm delivery fees by phone for addresses outside Sylhet City Corporation.</li>
+        <li><b>Order tracking and staff tools.</b> Customers use their order code and phone number to check progress. Staff get Telegram alerts for new orders, update delivery status, and record cash payments separately. The dashboard also shows revenue and top-selling dishes.</li>
+        <li><b>Deployment and backups.</b> Docker Compose packages the storefront, API, and database. A scheduled job makes nightly PostgreSQL backups and copies them to Cloudflare R2.</li>
       </ul>
       <a href="https://salt-ember.vercel.app/"><img src="https://img.shields.io/badge/Live_Storefront-%E2%9C%A8-5795CC?style=for-the-badge" alt="Live Storefront"/></a>
     </td>

@@ -8,13 +8,13 @@
   <div align="left" style="width: 85%;">
     <br/>
     <p style="font-size: 16px; line-height: 1.6;">
-      I am a <b>Full-Stack Developer</b> specializing in responsive, high-performance web applications with React, Next.js, and TypeScript. Over the past 3+ years, I worked remotely with Lexaeon, a New York agency, shipping production web interfaces in US Eastern time (EST/EDT).
+      I am a <b>Full-Stack engineer</b> with 3+ years of experience building scalable applications and modern full-stack architectures. For around two years, I worked remotely with Lexaeon, a New York agency, shipping production web interfaces.
     </p>
     <p style="font-size: 16px; line-height: 1.6;">
-      I pay equal attention to clean system architecture and interactive frontend polish. I design reliable backends with Node.js, Express, and MongoDB, and build fast user interfaces optimized for mobile networks and Core Web Vitals.
+      I've built complete web applications from frontend to backend. Developed responsive Uls, RESTful APIs, and database solutions for various clients and projects.
     </p>
     <p style="font-size: 16px; line-height: 1.6;">
-      I am open to full-stack and frontend engineering opportunities with global teams.
+      At <b>Lexaeon</b>, I converted complex Figma mockups into accessible code, wrote unit tests, reviewed pull requests, and integrated backend REST APIs under strict client deadlines.
     </p>
     <br/>
     <p style="display: flex; align-items: center; gap: 8px; font-size: 16px;">

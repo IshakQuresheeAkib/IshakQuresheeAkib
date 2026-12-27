@@ -34,40 +34,42 @@
 <div align="center">
   <table align="center" style="width: 100%; max-width: 1000px; margin: auto; border-collapse: collapse; text-align: center;">
     <tr>
-      <th align="center">Frontend</th>
-      <th align="center">Backend</th>
-      <th align="center">Database & Cloud</th>
-      <th align="center">DevOps & Tools</th>
+      <th align="center">Frontend &amp; UI Systems</th>
+      <th align="center">Backend &amp; Databases</th>
+      <th align="center">Payments, Auth &amp; Security</th>
+      <th align="center">Infrastructure, Media &amp; CMS</th>
     </tr>
     <tr>
       <td align="center" valign="top">
-        <img src="https://img.shields.io/badge/Next.js_-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" /><br/>
-        <img src="https://img.shields.io/badge/React_-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" /><br/>
-        <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" /><br/>
-        <img src="https://img.shields.io/badge/TailwindCSS_-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white" /><br/>
-        <img src="https://img.shields.io/badge/GSAP_-88CE02?style=for-the-badge&logo=greensock&logoColor=black" /><br/>
-        <img src="https://img.shields.io/badge/Zustand-443E38?style=for-the-badge&logo=react&logoColor=white" /><br/>
-        <img src="https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white" /><br/>
-        <img src="https://img.shields.io/badge/TanStack_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white" />
+        <img src="https://img.shields.io/badge/Next.js_16-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js 16" /><br/>
+        <img src="https://img.shields.io/badge/React_19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React 19" /><br/>
+        <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" /><br/>
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" /><br/>
+        <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" /><br/>
+        <img src="https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=black" alt="GSAP" /><br/>
+        <img src="https://img.shields.io/badge/Zustand-443E38?style=for-the-badge&logo=react&logoColor=white" alt="Zustand" />
       </td>
       <td align="center" valign="top">
-        <img src="https://img.shields.io/badge/Node.js_-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" /><br/>
-        <img src="https://img.shields.io/badge/Express_-404D59?style=for-the-badge&logo=express&logoColor=white" /><br/>
-        <img src="https://img.shields.io/badge/REST_APIs-02303A?style=for-the-badge&logo=json&logoColor=white" /><br/>
-        <img src="https://img.shields.io/badge/JWT_Auth-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" /><br/>
-        <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
+        <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" /><br/>
+        <img src="https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" /><br/>
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" /><br/>
+        <img src="https://img.shields.io/badge/Drizzle_ORM-C5F74F?style=for-the-badge&logo=drizzle&logoColor=black" alt="Drizzle ORM" /><br/>
+        <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" /><br/>
+        <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
       </td>
       <td align="center" valign="top">
-        <img src="https://img.shields.io/badge/MongoDB_-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" /><br/>
-        <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" /><br/>
-        <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
+        <img src="https://img.shields.io/badge/bKash_Payment-E2136E?style=for-the-badge" alt="bKash Payment" /><br/>
+        <img src="https://img.shields.io/badge/JWT_%26_RBAC-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT &amp; RBAC" /><br/>
+        <img src="https://img.shields.io/badge/NextAuth-000000?style=for-the-badge" alt="NextAuth" /><br/>
+        <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
       </td>
       <td align="center" valign="top">
-        <img src="https://img.shields.io/badge/Linux_VPS-FCC624?style=for-the-badge&logo=linux&logoColor=black" /><br/>
-        <img src="https://img.shields.io/badge/Git_Workflows-F05032?style=for-the-badge&logo=git&logoColor=white" /><br/>
-        <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /><br/>
-        <img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white" /><br/>
-        <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" /><br/>
+        <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx" /><br/>
+        <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white" alt="Cloudinary" /><br/>
+        <img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="WordPress" /><br/>
+        <img src="https://img.shields.io/badge/Git_%26_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Git &amp; GitHub" /><br/>
+        <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
       </td>
     </tr>
   </table>

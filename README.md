@@ -122,7 +122,7 @@
       <a href="https://minanclothing.com"><img src="https://img.shields.io/badge/Live_Storefront-%E2%9C%A8-974822?style=for-the-badge" alt="Storefront"/></a>
     </td>
     <td width="30%" align="center" style="padding: 20px;">
-      <img src="https://user-images.githubusercontent.com/74038190/212750672-2f3f2b50-c84f-4ed8-a60a-849ae69ff9df.gif" width="260" alt="MINAN Platform">
+      <img src="https://raw.githubusercontent.com/IshakQuresheeAkib/IshakQuresheeAkib/main/assets/minan-preview.gif" width="260" alt="MINAN Platform">
     </td>
   </tr>
 </table>
@@ -130,7 +130,7 @@
 <!-- Project 2: Salt & Ember -->
 <table width="90%" style="border-collapse: collapse; background: rgba(249, 121, 77, 0.05); backdrop-filter: blur(10px); border: 1px solid #5795CC; border-radius: 10px; margin-bottom: 20px;" align="center">
   <tr>
-    <td style="padding: 20px;">
+    <td width="70%" style="padding: 20px;">
       <h3 style="color:#5795CC; margin-top: 0;">🍽️ 2. Salt &amp; Ember | Restaurant Ordering Platform</h3>
       <p style="line-height: 1.6;">
         I built a restaurant ordering platform for Salt &amp; Ember in Sylhet, Bangladesh. Customers can browse the menu, order for cash on delivery, and track their order. Staff use a separate dashboard to manage the menu and handle orders.
@@ -143,6 +143,9 @@
         <li><b>Deployment and backups.</b> Docker Compose packages the storefront, API, and database. A scheduled job makes nightly PostgreSQL backups and copies them to Cloudflare R2.</li>
       </ul>
       <a href="https://salt-ember.vercel.app/"><img src="https://img.shields.io/badge/Live_Storefront-%E2%9C%A8-5795CC?style=for-the-badge" alt="Live Storefront"/></a>
+    </td>
+    <td width="30%" align="center" style="padding: 20px;">
+      <img src="https://raw.githubusercontent.com/IshakQuresheeAkib/IshakQuresheeAkib/main/assets/salt-ember-preview.gif" width="260" alt="Salt &amp; Ember Platform">
     </td>
   </tr>
 </table>
